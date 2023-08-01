@@ -11,5 +11,8 @@ USE
 - minimization
 - maximization
 
+Approach
+- memeorization  (top-down): use recursion with extra array known as cache
+- tabulation  (bottom-up): without using recursion, itmeans use loop only
 
 
