@@ -10,6 +10,7 @@ USE
 - count
 - minimization
 - maximization
+- yes/no based
 
 Approach
 - memeorization  (top-down): use recursion with extra array known as cache
